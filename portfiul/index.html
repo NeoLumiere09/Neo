@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="ru" data-theme="dark-blue">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Neo Lumière — арбитраж, Telegram-инфраструктура и техническая компетентность. Портфолио и личный бренд."
+    />
+    <title>Neo Lumière — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Перейти к контенту</a>
+
+    <div class="app">
+      <aside class="sidebar" aria-label="Sidebar">
+        <div class="sidebar__top">
+          <button
+            class="sidebar__burger"
+            type="button"
+            aria-label="Открыть меню"
+            aria-expanded="false"
+            aria-controls="sidebarNav"
+            data-burger
+          >
+            <span class="sidebar__burgerLines" aria-hidden="true"></span>
+          </button>
+
+          <div class="profile">
+            <div class="avatar avatar--img">
+              <img class="avatar__img" src="neo.jpg" alt="Neo Lumière" loading="lazy" />
+              <span class="avatar__ring" aria-hidden="true"></span>
+            </div>
+            <div class="profile__meta">
+              <div class="profile__name">Neo Lumière</div>
+              <div class="profile__tagline" data-i18n="sidebar.tagline">
+                Арбитражник. Telegram-разработчик. Работаю с системами, а не с
+                догадками.
+              </div>
+            </div>
+          </div>
+
+          <div class="controls">
+            <div class="controlGroup">
+              <div class="controlGroup__label" data-i18n="controls.language">
+                Язык
+              </div>
+              <div class="segmented" role="group" aria-label="Language">
+                <button class="segmented__btn is-active" type="button" data-lang="ru">
+                  RU
+                </button>
+                <button class="segmented__btn" type="button" data-lang="en">
+                  EN
+                </button>
+                <button class="segmented__btn" type="button" data-lang="uz">
+                  UZ
+                </button>
+              </div>
+            </div>
+
+            <div class="controlGroup">
+              <div class="controlGroup__label" data-i18n="controls.theme">Тема</div>
+              <div class="select">
+                <select aria-label="Theme" data-theme-select>
+                  <option value="dark-blue" selected data-i18n="themes.darkBlue">
+                    Dark Blue
+                  </option>
+                  <option value="pure-black" data-i18n="themes.pureBlack">
+                    Pure Black
+                  </option>
+                  <option value="neon" data-i18n="themes.neon">Neon Mode</option>
+                </select>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <nav class="nav" id="sidebarNav" aria-label="Navigation">
+          <a class="nav__link is-active" href="#home" data-nav data-i18n="nav.home"
+            >Главная</a
+          >
+          <a class="nav__link" href="#projects" data-nav data-i18n="nav.projects"
+            >Проекты</a
+          >
+          <a class="nav__link" href="#about" data-nav data-i18n="nav.about">Обо мне</a>
+          <a class="nav__link" href="#interests" data-nav data-i18n="nav.interests"
+            >Интересы</a
+          >
+          <a class="nav__link" href="#contacts" data-nav data-i18n="nav.contacts"
+            >Контакты</a
+          >
+        </nav>
+
+        <div class="metrics" aria-label="Mini metrics">
+          <div class="metric card card--tight">
+            <div class="metric__label" data-i18n="metrics.experience">Опыт</div>
+            <div class="metric__value">2+ <span data-i18n="metrics.years">года</span></div>
+          </div>
+          <div class="metric card card--tight">
+            <div class="metric__label" data-i18n="metrics.projects">Проекты</div>
+            <div class="metric__value">3+</div>
+          </div>
+          <div class="metric card card--tight">
+            <div class="metric__label" data-i18n="metrics.activity">Активность</div>
+            <div class="metric__value" data-i18n="metrics.high">высокая</div>
+          </div>
+        </div>
+
+        <div class="sidebar__bottom">
+          <div class="hint" data-i18n="sidebar.hint">
+            Фокус: контроль, система, предсказуемость.
+          </div>
+        </div>
+      </aside>
+
+      <main id="main" class="main" tabindex="-1">
+        <header id="home" class="section hero" data-reveal>
+          <div class="hero__grid">
+            <div class="hero__copy">
+              <div class="eyebrow" data-i18n="hero.eyebrow">Personal brand</div>
+              <h1 class="h1" data-i18n="hero.title">Мир вам.</h1>
+              <p class="lead" data-i18n="hero.subtitle">
+                Системный подход к арбитражу и Telegram-инструментам.
+              </p>
+
+              <div class="hero__ctaRow">
+                <a class="btn btn--primary" href="#projects" data-i18n="hero.cta"
+                  >Смотреть проекты</a
+                >
+                <a class="btn btn--ghost" href="#contacts" data-i18n="hero.cta2"
+                  >Контакты</a
+                >
+              </div>
+
+              <div class="chips" aria-label="Focus areas">
+                <span class="chip">Arbitrage</span>
+                <span class="chip">Telegram Infra</span>
+                <span class="chip">Automation</span>
+                <span class="chip">Analytics</span>
+              </div>
+            </div>
+
+            <article class="card projectCard" data-reveal>
+              <div class="projectCard__media" aria-hidden="true">
+                <img class="projectCard__img" src="bot.jpg" alt="" loading="lazy" />
+                <span class="projectCard__glow"></span>
+              </div>
+              <div class="projectCard__top">
+                <div class="badge">Featured</div>
+                <div class="projectCard__title">ANTAARAB | SMM</div>
+              </div>
+              <p class="projectCard__desc" data-i18n="hero.featuredDesc">
+                Автоматизированный сервис для предоставления SMM-услуг. Высокая
+                скорость, стабильность и масштабируемость.
+              </p>
+              <div class="projectCard__actions">
+                <a
+                  class="btn btn--glow"
+                  href="https://t.me/ANTAARABSMM_BOT"
+                  data-i18n="hero.open"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Открыть</a
+                >
+                <span class="metaLine" data-i18n="hero.metaLine"
+                  >Telegram • Infra • Stable</span
+                >
+              </div>
+            </article>
+          </div>
+        </header>
+
+        <section id="about" class="section" data-reveal>
+          <div class="section__head">
+            <h2 class="h2" data-i18n="about.title">О себе</h2>
+            <p class="muted" data-i18n="about.subtitle">
+              Минимум слов. Максимум структуры.
+            </p>
+          </div>
+
+          <div class="grid grid--2">
+            <article class="card" data-reveal>
+              <h3 class="h3" data-i18n="about.card1Title">Кто я</h3>
+              <ul class="list">
+                <li data-i18n="about.b1">Подросток с практическим опытом.</li>
+                <li data-i18n="about.b2">
+                  Специализация: арбитраж и Telegram.
+                </li>
+                <li data-i18n="about.b3">Сильная сторона: аналитика и язык (RU).</li>
+                <li data-i18n="about.b4">Подход: эффективность, а не хаос.</li>
+              </ul>
+            </article>
+
+            <article class="card" data-reveal>
+              <h3 class="h3" data-i18n="about.card2Title">Принцип</h3>
+              <p class="body" data-i18n="about.principle">
+                Я строю Telegram-инфраструктуру и рабочие процессы так, чтобы
+                результат был повторяемым. Метрики, контроль, автоматизация,
+                логика.
+              </p>
+              <div class="divider"></div>
+              <div class="kpiRow">
+                <div class="kpi">
+                  <div class="kpi__k">SLA</div>
+                  <div class="kpi__v" data-i18n="about.kpi1">стабильность</div>
+                </div>
+                <div class="kpi">
+                  <div class="kpi__k">Ops</div>
+                  <div class="kpi__v" data-i18n="about.kpi2">контроль</div>
+                </div>
+                <div class="kpi">
+                  <div class="kpi__k">Data</div>
+                  <div class="kpi__v" data-i18n="about.kpi3">аналитика</div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="projects" class="section" data-reveal>
+          <div class="section__head">
+            <h2 class="h2" data-i18n="projects.title">Проекты</h2>
+            <p class="muted" data-i18n="projects.subtitle">
+              Системы, которые работают. Без перегруза.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <article class="card project" data-reveal>
+              <div class="project__head">
+                <div class="project__name">ANTAARAB | SMM</div>
+                <div class="pill">bot</div>
+              </div>
+              <p class="project__desc" data-i18n="projects.p1">
+                Автоматизированный сервис SMM: заказ → выполнение → выдача результата.
+              </p>
+              <div class="project__actions">
+                <a
+                  class="btn btn--primary"
+                  href="https://t.me/ANTAARABSMM_BOT"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-i18n="projects.open"
+                  >Открыть</a
+                >
+              </div>
+            </article>
+
+            <article class="card project" data-reveal>
+              <div class="project__head">
+                <div class="project__name" data-i18n="projects.p2Title">
+                  Продажа Telegram Premium и Stars
+                </div>
+                <div class="pill">infra</div>
+              </div>
+              <p class="project__desc" data-i18n="projects.p2">
+                Витрина + обработка заявок + контроль статусов. Упор на скорость и
+                аккуратность.
+              </p>
+              <div class="project__actions">
+                <a
+                  class="btn btn--primary"
+                  href="https://t.me/SavdoPremum"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-i18n="projects.contact"
+                  >Связаться</a
+                >
+              </div>
+            </article>
+
+            <article class="card project" data-reveal>
+              <div class="project__head">
+                <div class="project__name" data-i18n="projects.p3Title">
+                  Язык-интерфейс
+                </div>
+                <div class="pill">ui</div>
+              </div>
+              <p class="project__desc" data-i18n="projects.p3">
+                Быстрый мультиязычный интерфейс (RU/EN/UZ) без тяжёлых библиотек.
+              </p>
+              <div class="project__actions">
+                <a
+                  class="btn btn--primary"
+                  href="https://t.me/setlanguage/ahui54"
+                  target="_blank"
+                  rel="noreferrer"
+                  data-i18n="projects.view"
+                  >Посмотреть</a
+                >
+                <a class="btn btn--ghost" href="#disclaimer" data-i18n="projects.notice"
+                  >Уведомление</a
+                >
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section id="disclaimer" class="section" data-reveal>
+          <div class="section__head">
+            <h2 class="h2" data-i18n="disc.title">Уведомление и отказ от ответственности</h2>
+            <p class="muted" data-i18n="disc.date">Актуально с: 8 ноября 2025</p>
+          </div>
+
+          <article class="card" data-reveal>
+            <ol class="list">
+              <li data-i18n="disc.p1">
+                Контент (включая стилизованные элементы интерфейса) носит развлекательный/юмористический
+                характер и не предназначен для унижения, клеветы или причинения вреда пользователям и третьим лицам.
+              </li>
+              <li data-i18n="disc.p2">
+                Использование/загрузка/просмотр означает добровольное согласие с данным уведомлением и понимание
+                развлекательного характера материалов.
+              </li>
+              <li data-i18n="disc.p3">
+                Автор не несёт ответственности за последствия использования, а также за субъективные реакции третьих лиц
+                и любые прямые/косвенные убытки, связанные с применением материалов.
+              </li>
+              <li data-i18n="disc.p4">
+                Автор заявляет о соблюдении действующего законодательства и правил платформы Telegram.
+              </li>
+            </ol>
+          </article>
+        </section>
+
+        <section id="interests" class="section" data-reveal>
+          <div class="section__head">
+            <h2 class="h2" data-i18n="interests.title">Интересы</h2>
+            <p class="muted" data-i18n="interests.subtitle">
+              Атмосфера, давление, мышление.
+            </p>
+          </div>
+
+          <div class="grid grid--3">
+            <div class="card" data-reveal>
+              <div class="iconTitle">
+                <span class="dot"></span>
+                <div>
+                  <div class="h3" data-i18n="interests.i1">Ужасы</div>
+                  <div class="muted" data-i18n="interests.i1d">Тишина важнее скримеров.</div>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-reveal>
+              <div class="iconTitle">
+                <span class="dot"></span>
+                <div>
+                  <div class="h3" data-i18n="interests.i2">Психологические ужасы</div>
+                  <div class="muted" data-i18n="interests.i2d">Сюжет как давление.</div>
+                </div>
+              </div>
+            </div>
+            <div class="card" data-reveal>
+              <div class="iconTitle">
+                <span class="dot"></span>
+                <div>
+                  <div class="h3" data-i18n="interests.i3">Фокус на атмосфере</div>
+                  <div class="muted" data-i18n="interests.i3d">Внимание к деталям.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section minimal" data-reveal>
+          <div class="minimal__card card">
+            <div class="minimal__title" data-i18n="minimal.title">Вдохновение</div>
+            <div class="minimal__text" data-i18n="minimal.text">
+              Есть вещи, которые не требуют объяснений.
+            </div>
+          </div>
+        </section>
+
+        <section id="contacts" class="section" data-reveal>
+          <div class="section__head">
+            <h2 class="h2" data-i18n="contacts.title">Контакты</h2>
+            <p class="muted" data-i18n="contacts.subtitle">
+              Быстро. По делу. Через Telegram.
+            </p>
+          </div>
+
+          <div class="grid grid--2">
+            <article class="card" data-reveal>
+              <h3 class="h3">Telegram</h3>
+              <p class="body" data-i18n="contacts.tgDesc">
+                Напиши — отвечу и уточню задачу.
+              </p>
+              <div class="stack">
+                <a
+                  class="btn btn--glow"
+                  href="https://t.me/NeoLumiere09"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  @NeoLumiere09
+                </a>
+                <div class="metaLine" data-i18n="contacts.note">(@NeoLumiere09)</div>
+              </div>
+            </article>
+
+            <article class="card" data-reveal>
+              <h3 class="h3" data-i18n="contacts.links">Внешние ссылки</h3>
+              <div class="stack">
+                <a class="linkRow" href="#projects">
+                  <span data-i18n="contacts.l1">Проекты</span>
+                  <span class="arrow" aria-hidden="true">→</span>
+                </a>
+                <a class="linkRow" href="#about">
+                  <span data-i18n="contacts.l2">Обо мне</span>
+                  <span class="arrow" aria-hidden="true">→</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <footer class="footer" data-reveal>
+          <div class="footer__inner">
+            <a
+              class="footer__link"
+              href="https://telegra.ph/Oficialnoe-zayavlenie-o-soblyudenii-zakonodatelstva-i-pravil-platformy-10-06-2"
+              target="_blank"
+              rel="noreferrer"
+            >
+              telegra.ph • compliance
+            </a>
+            <div class="footer__text" data-i18n="footer.text">
+              Все проекты соответствуют правилам платформ и действующему законодательству.
+            </div>
+          </div>
+        </footer>
+      </main>
+    </div>
+
+    <div class="backdrop" data-backdrop hidden></div>
+
+    <script src="assets/js/app.js" defer></script>
+  </body>
+</html>
+
+
